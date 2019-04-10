@@ -35,11 +35,11 @@ A quick overview over the steps needed to use OSEM. Detailed instructions will s
 
   If you have not already downloaded the OSEM files to your hard drive, it is now time to do so (if you are using OSEM as is, you only need the files in the `sosci`-folder).
 
-  1. Upload `layout.osem.xml` to SoSci via "Questionnaire / Questionnaire Layout / Import Layout from File". It will be automatically set to default layout, but you will want to use another layout for the main questionnaire, so set another one as default instead.
-  2. Import the five variable files `variables_xxx.xml` via "List of Questions / New section / Import Question from File". Be sure to import them each as a new section and retain their default IDs ("CL", "CS", "DT", "MO", and "OS").
-  3. Import `osem.min.js` via "Questionnaire / Image and Media Files / Upload media files".
-  4. Create three new questionnaire pages ("Compose Questionnaire") where the selection task should take place. Their IDs have to be, in this order, "osemHub", "osemSpokes", and "osemEnd".
-  5. Finally, place a "PHP code" element at the top of both the "osemHub" and the "osemSpokes" questionnaire page. Copy the contents of `hub.php` into the PHP code element on "osemHub", and the contents of `spokes.php` into the PHP code on "osemSpokes". (No futher code needs to be placed on "osemEnd" and you may already place post-task questionnaire questions on this page.)
+  - Upload `layout.osem.xml` to SoSci via "Questionnaire / Questionnaire Layout / Import Layout from File". It will be automatically set to default layout, but you will want to use another layout for the main questionnaire, so set another one as default instead.
+  - Import the five variable files `variables_xxx.xml` via "List of Questions / New section / Import Question from File". Be sure to import them each as a new section and retain their default IDs ("CL", "CS", "DT", "MO", and "OS").
+  - Import `osem.min.js` via "Questionnaire / Image and Media Files / Upload media files".
+  - Create three new questionnaire pages ("Compose Questionnaire") where the selection task should take place. Their IDs have to be, in this order, "osemHub", "osemSpokes", and "osemEnd".
+  - Finally, place a "PHP code" element at the top of both the "osemHub" and the "osemSpokes" questionnaire page. Copy the contents of `hub.php` into the PHP code element on "osemHub", and the contents of `spokes.php` into the PHP code on "osemSpokes". (No futher code needs to be placed on "osemEnd" and you may already place post-task questionnaire questions on this page.)
 
 
 5. **Configure scripts**
@@ -56,13 +56,13 @@ A quick overview over the steps needed to use OSEM. Detailed instructions will s
 
   The internal variable question fields imported in step 4 store all selection task variables. Make sure that the number of internal variable questions in categories `CL`, `DT`, and `MO` (which store click, dwell time, and cursor movement information, respectively) match the number of clicks defined in step 5. In case you need more than 20 that are imported by default, You can easily duplicate these question fields by selecting the question via "List of Questions" and click on the "Duplicate"-Button on top. The number of questions in `CO` (coordinates of spoke links on the hub page) should match the number of spokes present on the spokes.
 
-6. **Import stimuli**
+7. **Import stimuli**
 
   Import your stimulus files by adding the HTML code of each page via "Text Elements and Labels / New Text Element" and changing "Formatting" to "HTML code". Give them some descriptive names (e.g., "hub", "spoke1", "spoke2", etc.).
 
   Further media files (e.g., CSS, images) can be uploaded via "Questionnaire / Image and Media Files / Upload media files".
 
-7. **Display stimulus files**
+8. **Display stimulus files**
 
   Finally, set up the (conditional) display of the stimulus files on the respective questionnaire pages. A static hub file, for example, may be displayed on the hub questionnaire ("osemHUB") page by adding a PHP element below the OSEM PHP element containing `text('hub');`.
 
