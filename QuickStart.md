@@ -1,10 +1,10 @@
 # Quick Start
 
-A quick overview over the steps needed to use OSEM. Detailed instructions are linked under each step.
+A quick overview over the steps needed to use OSEM. Detailed instructions will soon be linked under each step.
 
 1. **Design your experiment**
 
-  OSEM supports any experimental design for mock website experiments as long as they follow a strict hub-and-spoke logic. Read more about the rationale behind mock website experiments here.
+  OSEM supports any experimental design for mock website experiments as long as they follow a strict hub-and-spoke logic.
 
   Most crucially for OSEM, you need to decide about the end conditions of the selection task. OSEM supports three kinds of end conditions (or combinations of these):
 
@@ -44,4 +44,26 @@ A quick overview over the steps needed to use OSEM. Detailed instructions are li
 
 5. **Configure scripts**
 
-  Go to the "osemHub" questionnaire page. In the PHP code element, edit the options according to your study design. 
+  Go to the "osemHub" questionnaire page. In the PHP code element, edit the options according to your study design. `$osemEnd` contains values for all possible end conditions:
+
+  - The number of clicks (`"clicks" =>`) has to be set to a positive integer.
+  - The time limit (`"time" =>`) can be set to any positive integer (=time limit in seconds), or to `0` if the task should not have a time limit.
+  - The option for the user to manually abort the selection task (`"manual" =>`) can be set to either `TRUE` or `FALSE`.
+
+  `$osemBar` contains settings to display the bar and/or certain elements of it (`TRUE`/ `FALSE`), and text strings to be used for bar elements.
+
+6. **Adapt question files**
+
+  The internal variable question fields imported in step 4 store all selection task variables. Make sure that the number of internal variable questions in categories `CL`, `DT`, and `MO` (which store click, dwell time, and cursor movement information, respectively) match the number of clicks defined in step 5. In case you need more than 20 that are imported by default, You can easily duplicate these question fields by selecting the question via "List of Questions" and click on the "Duplicate"-Button on top. The number of questions in `CO` (coordinates of spoke links on the hub page) should match the number of spokes present on the spokes.
+
+6. **Import stimuli**
+
+  Import your stimulus files by adding the HTML code of each page via "Text Elements and Labels / New Text Element" and changing "Formatting" to "HTML code". Give them some descriptive names (e.g., "hub", "spoke1", "spoke2", etc.).
+
+  Further media files (e.g., CSS, images) can be uploaded via "Questionnaire / Image and Media Files / Upload media files".
+
+7. **Display stimulus files**
+
+  Finally, set up the (conditional) display of the stimulus files on the respective questionnaire pages. A static hub file, for example, may be displayed on the hub questionnaire ("osemHUB") page by adding a PHP element below the OSEM PHP element containing `text('hub');`.
+
+  The numeric ID of the selected spoke is stored in the variable `'OS01_02'`. Thus, following the nomenclature used above, spoke pages may be diplayed conditionally on the spokes questonnaire page ("osemSpokes") by adding a PHP element below the OSEM PHP element containing `text('spoke' . value('OS01_02'));`
