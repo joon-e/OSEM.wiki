@@ -58,4 +58,4 @@ After:
 </footer>
 ```
 
-We are now ready to set-up the project in _SoSciSurvey_.
+We are now ready to [set-up the project in _SoSciSurvey_](https://github.com/joon-e/OSEM/wiki/Project-setup).

@@ -16,7 +16,7 @@ This guide will help you set up your own mock website experiments with __OSEM__ 
 
 3. __Implementation into SoSci Survey__
 
-   3.1. Project setup
+   [3.1. Project setup](https://github.com/joon-e/OSEM/wiki/Project-setup)
 
    3.2. File import
 
