@@ -4,34 +4,34 @@ This guide will help you set up your own mock website experiments with __OSEM__ 
 
 1. __Introduction__
 
-  1.1. What is OSEM?
+   1.1. What is OSEM?
 
-  1.2. Directory structure
+   1.2. Directory structure
 
 2. __Experimental and stimulus design__
 
-  2.1. Experiment planning
+   2.1. Experiment planning
 
-  2.2. Stimulus preparation
+   2.2. Stimulus preparation
 
 3. __Implementation into SoSci Survey__
 
-  3.1. Project setup
+   3.1. Project setup
 
-  3.2. File import
+   3.2. File import
 
-  3.3. Script configuration
+   3.3. Script configuration
 
-  3.4. Variable preparation
+   3.4. Variable preparation
 
-  3.5. Stimulus upload and integration
+   3.5. Stimulus upload and integration
 
-  3.6. Rotating and randomized hub pages
+   3.6. Rotating and randomized hub pages
 
 4. __Data handling and analysis__
 
-  4.1. Access data
+   4.1. Access data
 
-  4.2. Data structure
+   4.2. Data structure
 
-  4.3. Restructuring data
+   4.3. Restructuring data
