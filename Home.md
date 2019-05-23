@@ -4,15 +4,15 @@ This guide will help you set up your own mock website experiments with __OSEM__ 
 
 1. __Introduction__
 
-   1.1. What is OSEM?
+   [1.1. What is OSEM?](https://github.com/joon-e/OSEM/wiki/WhatIsOSEM)
 
-   1.2. Directory structure
+   [1.2. Directory structure](https://github.com/joon-e/OSEM/wiki/DirectoryStructure)
 
 2. __Experimental and stimulus design__
 
-   2.1. Experiment planning
+   [2.1. Experiment planning](https://github.com/joon-e/OSEM/wiki/ExperimentPlanning)
 
-   2.2. Stimulus preparation
+   [2.2. Stimulus preparation](https://github.com/joon-e/OSEM/wiki/StimulusPreparation)
 
 3. __Implementation into SoSci Survey__
 
