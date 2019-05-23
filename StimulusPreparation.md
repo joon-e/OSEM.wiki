@@ -16,7 +16,7 @@ We now need to modify all five HTML files by replacing all HTML links (`<a></a>`
 
 This is the first spoke link in the `hub.html`:
 
-```
+```html
 <div class="spoke-box">
     <img src="1.png">
     <div class="spoke-headline"><a href="spoke1.html">Spoke Link 1</a></div>
@@ -32,7 +32,7 @@ We need to make four modifications here:
 
 Thus, the modified spoke link should look like this (see also `hub_modified.html`):
 
-```
+```html
 <div class="spoke-box osemSpoke" data-osem-spoke="1">
     <img src="1.png">
     <div class="spoke-headline osemClickable">Spoke Link 1</div>
@@ -45,14 +45,14 @@ Continue with the other spoke links. As you can see, `osemClickable` may be adde
 Finally, we need to modify the spoke HTML files. Here, we only need to remove all `<a>` and add the class `osemClickable` to these elements:
 
 Before:
-```
+```html
 <footer>
     <div class="back-to-hub"><a href="hub.html">Back to hub</a></div>
 </footer>
 ```
 
 After:
-```
+```html
 <footer>
     <div class="back-to-hub osemClickable">Back to hub</div>
 </footer>
