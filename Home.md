@@ -1,21 +1,37 @@
 # Welcome to the OSEM wiki!
 
-### Getting started
+This guide will help you set up your own mock website experiments with __OSEM__ and [SoSciSurvey](https://www.soscisurvey.de/en/index).
 
-* What is OSEM?
-* Quick start
-* Setting up the demo project
+1. __Introduction__
 
-### Experimental and stimulus design
+  1.1. What is OSEM?
 
-### Implementation into SoSci Survey
+  1.2. Directory structure
 
-### Data handling and analysis
+2. __Experimental and stimulus design__
 
-### Modify and adapt
+  2.1. Experiment planning
 
-* Directory structure
+  2.2. Stimulus preparation
 
-### FAQ
+3. __Implementation into SoSci Survey__
 
-### Further reading
+  3.1. Project setup
+
+  3.2. File import
+
+  3.3. Script configuration
+
+  3.4. Variable preparation
+
+  3.5. Stimulus upload and integration
+
+  3.6. Rotating and randomized hub pages
+
+4. __Data handling and analysis__
+
+  4.1. Access data
+
+  4.2. Data structure
+
+  4.3. Restructuring data
