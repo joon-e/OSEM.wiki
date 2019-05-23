@@ -38,8 +38,8 @@ A quick overview over the steps needed to use OSEM. Detailed instructions will s
   - Upload `layout.osem.xml` to SoSci via "Questionnaire / Questionnaire Layout / Import Layout from File". It will be automatically set to default layout, but you will want to use another layout for the main questionnaire, so set another one as default instead.
   - Import the five variable files `variables_xxx.xml` via "List of Questions / New section / Import Question from File". Be sure to import them each as a new section and retain their default IDs ("CL", "CS", "DT", "MO", and "OS").
   - Import `osem.min.js` via "Questionnaire / Image and Media Files / Upload media files".
-  - Create three new questionnaire pages ("Compose Questionnaire") where the selection task should take place. Their IDs have to be, in this order, "osemHub", "osemSpokes", and "osemEnd".
-  - Finally, place a "PHP code" element at the top of both the "osemHub" and the "osemSpokes" questionnaire page. Copy the contents of `hub.php` into the PHP code element on "osemHub", and the contents of `spokes.php` into the PHP code on "osemSpokes". (No futher code needs to be placed on "osemEnd" and you may already place post-task questionnaire questions on this page.)
+
+  - Finally, place a "PHP code" element at the top of both the "osemHub" and the "osemSpokes" questionnaire page. Copy the contents of `hub.php` into the PHP code element on "osemHub", and the contents of `spokes.php` into the PHP code on "osemSpokes". (No futher code needs to be placed on "osemEnd").
 
 
 5. **Configure scripts**

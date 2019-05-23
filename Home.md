@@ -22,11 +22,9 @@ This guide will help you set up your own mock website experiments with __OSEM__ 
 
    3.3. Script configuration
 
-   3.4. Variable preparation
+   3.4. Stimulus upload and integration
 
-   3.5. Stimulus upload and integration
-
-   3.6. Rotating and randomized hub pages
+   3.5. Rotating and randomized hub pages
 
 4. __Data handling and analysis__
 
