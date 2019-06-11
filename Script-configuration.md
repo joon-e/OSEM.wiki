@@ -54,4 +54,4 @@ $osemBar = [
 
 Second, adapt the question variables. As we only have four spokes present on our hub, we can delete the question "CO05" to "CO12" under "__CO__ OSEM Coordinates" in the "List of Questions".
 
-We can now upload and integrate our stimulus files.
+We can now [upload and integrate our stimulus files](https://github.com/joon-e/OSEM/wiki/Stimulus-upload-and-integration).

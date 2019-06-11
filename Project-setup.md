@@ -12,4 +12,4 @@ Create three new questionnaire pages ("Compose Questionnaire") where the selecti
 
 There are no specific steps necessary for the demo files to work, as long as you have followed the steps detailed above.
 
-We can now import all files into _SoSciSurvey_.
+We can now [import all files](https://github.com/joon-e/OSEM/wiki/File-import) into _SoSciSurvey_.

@@ -18,11 +18,11 @@ This guide will help you set up your own mock website experiments with __OSEM__ 
 
    [3.1. Project setup](https://github.com/joon-e/OSEM/wiki/Project-setup)
 
-   3.2. File import
+   [3.2. File import](https://github.com/joon-e/OSEM/wiki/File-import)
 
-   3.3. Script configuration
+   [3.3. Script configuration](https://github.com/joon-e/OSEM/wiki/Script-configuration)
 
-   3.4. Stimulus upload and integration
+   [3.4. Stimulus upload and integration](https://github.com/joon-e/OSEM/wiki/Stimulus-upload-and-integration)
 
    3.5. Rotating and randomized hub pages
 

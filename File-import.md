@@ -13,4 +13,4 @@ If you have not already downloaded the OSEM files to your hard drive, it is now 
 
 Again, no specific steps are necessary for the demo project as long as you have followed the steps detailed above.
 
-We can now configure the scripts to match our experiment design.
+We can now [configure the scripts](https://github.com/joon-e/OSEM/wiki/Script-configuration) to match our experiment design.
