@@ -28,8 +28,8 @@ This guide will help you set up your own mock website experiments with __OSEM__ 
 
 4. __Data handling and analysis__
 
-   4.1. Access data
+   4.1. Data structure
 
-   4.2. Data structure
+   4.2. Accessing data
 
    4.3. Restructuring data
