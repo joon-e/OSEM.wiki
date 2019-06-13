@@ -94,7 +94,7 @@ data %>%
 This will return a dataset of the following form:
 
 ```r
-   CASE x     y     t    
+    CASE x     y     t    
    <int> <chr> <chr> <chr>
 1    114 0     0     0    
 2    114 1262  411   200  
