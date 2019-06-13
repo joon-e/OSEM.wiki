@@ -24,7 +24,7 @@ This guide will help you set up your own mock website experiments with __OSEM__ 
 
    [3.4. Stimulus upload and integration](https://github.com/joon-e/OSEM/wiki/Stimulus-upload-and-integration)
 
-   3.5. Rotating and randomized hub pages
+   [3.5. Rotating and randomized hub pages](https://github.com/joon-e/OSEM/wiki/Rotating-and-randomized-hub-pages)
 
 4. __Data handling and analysis__
 
