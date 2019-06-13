@@ -3,7 +3,7 @@
 All selection data will be stored in the following variables:
 
 - __CLXX__: Selection information for click XX
-  - __CLXX_01__: Selection/spoke ID
+  - __CLXX_01__: Selection/spoke ID (_Note:_ This will contain the value `0` if the selection task ended on the hub page before another selection could be amde)
   - __CLXX_02__: Dwell time on hub page until selection in ms
   - __CLXX_03__: UNIX timestamp of click
 - __DTXX__: Spoke dwell time information for click XX
