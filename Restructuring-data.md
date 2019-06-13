@@ -1,6 +1,6 @@
 # Restructuring data
 
-OSEM data is, just like the questionnaire data, on a *participant level* (one row per participant). Depending on your data analysis strategy, it may be necessary to restructure the data. Here are some ways to achieve this in R. I highly recommend to use the [Tidyverse](https://www.tidyverse.org/) packages to restructe data. For the following, it assumed that the dataset is in an R object called `data` and the tidyverse packages were loaded with `library(tidyverse)`.
+OSEM data is, just like the questionnaire data, on a *participant level* (one row per participant). Depending on your data analysis strategy, it may be necessary to restructure the data. Here are some ways to achieve this in R. I highly recommend to use the [Tidyverse](https://www.tidyverse.org/) packages to restructure data. For the following, it is assumed that the dataset is in an R object called `data` and the tidyverse packages were loaded with `library(tidyverse)`.
 
 ## Restructure data to selection level
 
