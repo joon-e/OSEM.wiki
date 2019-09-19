@@ -10,7 +10,7 @@ All other files (e.g., image files, CSS stylesheets) need to be uploaded under "
 
 Head to "Compose Questionnaire". Display the hub page on the hub questionnaire ("osemHub") page by either dragging the text element or  adding a PHP element containing `text('hub');` __below__ the OSEM PHP element .
 
-The numeric ID of the selected spoke is stored in the variable `'OS01_02'`. Thus, following the nomenclature used above, spoke pages may be displayed conditionally on the spokes questonnaire page ("osemSpokes") by adding a PHP element below the OSEM PHP element containing `text('spoke' . value('OS01_02'));`.
+The numeric ID of the selected spoke is available on the spoke page through the PHP variable `$spokeID`. Thus, following the nomenclature used above, spoke pages may be displayed conditionally on the spokes questonnaire page ("osemSpokes") by adding a PHP element below the OSEM PHP element containing `text('spoke' . $spokeID);`.
 
 Finally, if using custom stylesheets or scripts, make sure that they are loaded with the stimulus files. A good place to load these files is the head of the OSEM questionnaire layout. Go to "Questionnaire Layout" and click on the edit button next to "OSEM Layout", then navigate to "HTML Template of the Layout" and add your files to the `<head>` section of the template. For example, a `<link rel="stylesheet">` tag may be used to include your own CSS stylesheets.
 
@@ -83,6 +83,6 @@ We will first make sure that our custom stylesheet is loaded on the questionnair
 ```
 Now, head to "Compose Questionnaire" and select the "osemHub" questionnaire page. Drag a new PHP code element below the PHP code element containing the OSEM script text and insert the following text: `text('hub');`.
 
-Finally, select the "osemSpokes" questionnaire page and add another PHP code element below the code element containing the OSEM script text and insert the following text: `text('spoke' . value('OS01_02'));`.
+Finally, select the "osemSpokes" questionnaire page and add another PHP code element below the code element containing the OSEM script text and insert the following text: `text('spoke' . $spokeID);`.
 
 Congratulations, you have now fully configured the selection task. Give it a test by clicking on the preview buttons on the top "Questionnaire Pages" edit page.
