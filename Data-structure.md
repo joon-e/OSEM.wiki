@@ -27,6 +27,6 @@ All selection data will be stored in the following variables:
   - __OS01_05__: Task ended: yes (`1`) / no (`0`)
 - __OS02__: Screen info
   - __OS02_01__: Browser window size x-value in pixels
-  - __OS02_02__: Browser window soue y-value in pixels
+  - __OS02_02__: Browser window size y-value in pixels
 - __OS03__: Further checks
   - __OS03_01__: Participant used manual abort: yes (`1`) / no (`0`)
