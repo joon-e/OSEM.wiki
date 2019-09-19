@@ -18,4 +18,4 @@ Open `hub.html` in a browser of your choice. As you can see, you can navigate fr
 
 For this demo project, we decide to use a combinations of two end conditions, a *time limit* of 180 seconds and *manual abort*.
 
-We now have to [modify some parts of these HTML stimuli to prepare them for being compatible with the OSEM scripts](https://github.com/joon-e/OSEM/wiki/Experiment-planning).
+We now have to [modify some parts of these HTML stimuli to prepare them for being compatible with the OSEM scripts](https://github.com/joon-e/OSEM/wiki/Stimulus-preparation).
