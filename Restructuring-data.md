@@ -75,6 +75,45 @@ This will return a dataset of the following form:
 10 114           3     2        0
 ```
 
+## Restructure to spoke level
+
+From here, we can easily restructure the data to *spoke level* (one row per spoke). For example, to get the total clicks per spoke, we can simply `group_by()` by spoke and then `summarise()` the `selected` variable:
+
+```r
+spoke_total_clicks <- decisions %>%
+  group_by(spoke) %>%
+  summarise(n_clicks_total = sum(selected))
+```
+...which will result in:
+
+```r
+  spoke n_clicks_total
+  <dbl>          <dbl>
+1     1              2
+2     2              3
+3     3              2
+4     4              3
+```
+Some additional steps are needed if we instead want the number of clicks per selection per spoke:
+
+```r
+spoke_clicks <- decisions %>%
+  group_by(spoke, selection) %>%
+  summarise(clicks = sum(selected)) %>%
+  mutate(selection = paste("n_click_", selection, sep = "")) %>%
+  spread(selection, clicks)
+```
+...which will result in:
+
+```r
+  spoke n_click_1 n_click_2 n_click_3
+  <dbl>     <dbl>     <dbl>     <dbl>
+1     1         1         1         0
+2     2         1         2         0
+3     3         0         0         2
+4     4         2         1         0
+```
+
 ## Unpack cursor tracking vectors
 
 Cursor tracking data is stored in three comma-separated vectors per selection decision. We can unpack those vectors as follows:
@@ -89,7 +128,7 @@ data %>%
   # Split vectors at comma into list
   modify_at(2:4, str_split, ",") %>%
   # Unnest elements
-  unnest(x, y, t)
+  unnest(c(x, y, t))
 ```
 This will return a dataset of the following form:
 
