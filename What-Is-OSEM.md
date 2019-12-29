@@ -10,6 +10,10 @@ Building on the _mock website paradigm_, OSEM allows researchers to...
 
 OSEM uses only software and technologies that are free-of-charge for academic researchers, does not restrict participants to certain devices or certain browsers, and does not obligate users to install additional software.
 
+For a detailed introduction to the tool and mock website experiments, please see:
+
+Unkel, J. (2019). Measuring selective exposure in mock website experiments: A simple, free, and open-source solution. _Communication Methods and Measures. Advance online publication_. doi: [10.1080/19312458.2019.1708284](https://doi.org/10.1080/19312458.2019.1708284)
+
 ## About mock website experiments
 
 Mock website experiments combine the experimental logic of choice experiments with interactive website stimuli that unobtrusively track the selection decisions. Participants select options (i.e., links) on a _hub_ page to navigate to other pages (_spoke_ pages). Crucially, spoke pages are linked to from the hub page, but not to each other (_hub-and-spoke navigation_).
